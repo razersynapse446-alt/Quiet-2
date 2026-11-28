@@ -1,0 +1,34 @@
+# FPSBoost Access Widener
+# Makes private/protected fields and methods accessible for mixins
+
+# Chunk rendering optimization
+net.minecraft.client.renderer.chunk.RenderChunkBuilder -> net.minecraft.client.renderer.chunk.RenderChunkRebuildTask
+net.minecraft.client.renderer.chunk.RenderChunkRebuildTask rebuildTask
+
+# Frustum culling
+net.minecraft.client.renderer.LevelRenderer renderChunk
+net.minecraft.client.renderer.LevelRenderer viewArea
+net.minecraft.client.renderer.LevelRenderer renderChunks
+net.minecraft.client.renderer.LevelRenderer chunkRenderDispatcher
+
+# Block entity rendering optimization
+net.minecraft.client.renderer.blockentity.BlockEntityRenderDispatcher renderers
+net.minecraft.client.renderer.blockentity.BlockEntityRenderDispatcher blockEntityRenderDispatcher
+
+# Particle optimization
+net.minecraft.client.particle.ParticleEngine particles
+net.minecraft.client.particle.ParticleEngine trackedParticles
+
+# Entity rendering optimization
+net.minecraft.client.renderer.entity.EntityRenderDispatcher entityRenderDispatcher
+net.minecraft.client.renderer.entity.EntityRenderDispatcher renderers
+
+# Memory optimization
+net.minecraft.client.renderer.texture.TextureManager textures
+net.minecraft.client.renderer.texture.TextureManager textureMap
+
+# Chunk cache
+net.minecraft.world.level.chunk.LevelChunk blockEntities
+net.minecraft.world.level.chunk.LevelChunk entities
+net.minecraft.world.level.chunk.LevelChunk blockEntityMap
+net.minecraft.world.level.chunk.LevelChunk entityMap

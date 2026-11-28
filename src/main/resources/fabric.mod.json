@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsboost",
+  "version": "1.0.0",
+  "name": "FPSBoost",
+  "description": "FPS optimization mod for Minecraft - improves rendering performance through frustum culling, chunk caching, and reduced overdraw",
+  "authors": ["evofo"],
+  "contact": {
+    "homepage": "https://github.com/evofo/fpsboost",
+    "sources": "https://github.com/evofo/fpsboost"
+  },
+  "license": "MIT",
+  "icon": "assets/fpsboost/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.fpsboost.FPSBoost"
+    ],
+    "client": [
+      "com.fpsboost.client.FPSBoostClient"
+    ],
+    "modmenu": [
+      "com.fpsboost.config.FPSBoostModMenu"
+    ]
+  },
+  "mixins": [
+    "fpsboost.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.11",
+    "fabric-api": ">=0.116.0"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "GitHub": "https://github.com/evofo/fpsboost",
+        "Issues": "https://github.com/evofo/fpsboost/issues"
+      }
+    }
+  }
+}
